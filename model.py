@@ -9,7 +9,7 @@ import pandas as pd
 test_df = pd.read_csv("sign_mnist_test.csv")
 train_df = pd.read_csv("sign_mnist_train.csv")
 
-# Extract labels and remove label columns from DataFrames
+# This is to extract labels and remove label columns from DataFrames
 y_train = train_df['label']
 y_test = test_df['label']
 del train_df['label']
@@ -21,7 +21,7 @@ label_binarizer = LabelBinarizer()
 y_train = label_binarizer.fit_transform(y_train)
 y_test = label_binarizer.fit_transform(y_test)
 
-# Extract pixel data and normalize to [0, 1] range
+# Extract pixel data and normalize to [0, 1] range (Concept of normalization)
 x_train = train_df.values
 x_test = test_df.values
 x_train = x_train / 255

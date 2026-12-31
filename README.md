@@ -136,4 +136,4 @@ Contributions are welcome to this project. To contribute:
 5. Open a pull request.
 
   ## 👤 Author
-- **Aadit Singh**
+- **Navya Tewari**
