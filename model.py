@@ -2,7 +2,7 @@
 from keras.models import Sequential
 from keras.callbacks import ReduceLROnPlateau
 from keras.layers import Dense, Conv2D, MaxPool2D, Flatten, Dropout, BatchNormalization
-from tensorflow.keras.preprocessing.image import ImageDataGenerator
+from keras.preprocessing.image import ImageDataGenerator
 import pandas as pd
 
 # Load the test and train CSV files into DataFrames
@@ -16,7 +16,7 @@ del train_df['label']
 del test_df['label']
 
 # Convert labels to one-hot encoded format
-from sklearn.preprocessing import  LabelBinarizer
+from sklearn.preprocessing import LabelBinarizer
 label_binarizer = LabelBinarizer()
 y_train = label_binarizer.fit_transform(y_train)
 y_test = label_binarizer.fit_transform(y_test)
